@@ -57,8 +57,6 @@ I'm a Computer Science student at Ariel University with a passion for **cybersec
 
 ## 📊 GitHub Stats
 
-## 📊 GitHub Stats
-
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=NadavCohen10&theme=tokyo-night&hide_border=true" width="100%" />
 </p>
